@@ -37,11 +37,11 @@ func getOperationName() string {
 
 func getNumbers() []float64 {
 	var stringNumbers string
+	var numbers []float64
 
 	fmt.Println("Enter numbers: ")
 	fmt.Scan(&stringNumbers)
 
-	numbers := make([]float64, len(stringNumbers))
 	split := strings.Split(stringNumbers, ",")
 
 	for _, part := range split {
